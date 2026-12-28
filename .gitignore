@@ -1,0 +1,14 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+crash.log
+
+# Kubernetes and credentials
+kubeconfig
+*.kubeconfig
+retail-k3s
+*.pem
+*.key
+.env
