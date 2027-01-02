@@ -4,6 +4,8 @@
 *.tfstate.backup
 *.tfvars
 crash.log
+terraform/env/ansible_inventory.ini
+terraform/env/ansible_vars.yml
 
 # Kubernetes and credentials
 kubeconfig
@@ -11,6 +13,8 @@ kubeconfig
 retail-k3s
 *.pem
 *.key
+
+
 .env
 /aws
 backlog.md

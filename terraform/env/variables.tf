@@ -52,3 +52,9 @@ variable "worker_count" {
     error_message = "worker_count must be either 2 or 3."
   }
 }
+
+variable "ssh_private_key_path" {
+  description = "Path to the local SSH private key used by Ansible"
+  type        = string
+  default     = "~/.ssh/retail-store-k3s-2027.pem"
+}
