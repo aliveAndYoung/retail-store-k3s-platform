@@ -12,3 +12,5 @@ retail-k3s
 *.pem
 *.key
 .env
+/aws
+backlog.md
