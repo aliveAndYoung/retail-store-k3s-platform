@@ -1,10 +1,17 @@
-.PHONY: bootstrap up ansible deploy loadtest destroy nuke
+.PHONY: bootstrap up down destroy ansible deploy loadtest nuke
 
 bootstrap:
 	@echo "TODO: terraform/bootstrap"
 
 up:
-	@echo "TODO: bootstrap and deploy"
+	terraform -chdir=terraform/env init
+	terraform -chdir=terraform/env apply
+
+down:
+	terraform -chdir=terraform/env init
+	terraform -chdir=terraform/env destroy
+
+destroy: down
 
 ansible:
 	@echo "TODO: configure k3s nodes"
@@ -14,9 +21,6 @@ deploy:
 
 loadtest:
 	@echo "TODO: run k6 load test"
-
-destroy:
-	@echo "TODO: terraform destroy"
 
 nuke:
 	@echo "TODO: remove all persistent infrastructure"
